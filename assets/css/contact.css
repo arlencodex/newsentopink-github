@@ -428,15 +428,24 @@
     footer .ft-links a { color: #555; transition: color .2s; }
     footer .ft-links a:hover { color: #fff; }
 
-    /* ── RESPONSIVE ── */
-    @media (max-width: 900px) {
-      .article-outer { grid-template-columns: 1fr; gap: 40px; }
-      .sidebar-sticky { position: static; }
-      .more-grid { grid-template-columns: 1fr; }
-      .article-headline { font-size: 32px; }
-      .topbar-nav { display: none; }
-    
-    }
+@media (max-width: 900px) {
+  .article-outer {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .sidebar-sticky {
+    position: static;
+  }
+
+  .more-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .article-headline {
+    font-size: 32px;
+  }
+}
 
    /* ===== Desktop & Tablet (Default) ===== */
 
@@ -492,10 +501,7 @@
     }
 
     /* Hide desktop navigation */
-    .topbar-nav {
-        display: none;
-    }
-
+   
     /* Show hamburger only on phones */
     .mobile-menu-btn {
         display: block;
