@@ -670,11 +670,76 @@
     footer .ft-links a { color: #555; transition: color .2s; }
     footer .ft-links a:hover { color: #fff; }
 
-    /* ── RESPONSIVE ── */
+   /* ── RESPONSIVE ── */
     @media (max-width: 900px) {
       .article-outer { grid-template-columns: 1fr; gap: 40px; }
       .sidebar-sticky { position: static; }
       .more-grid { grid-template-columns: 1fr; }
       .article-headline { font-size: 32px; }
       .topbar-nav { display: none; }
+    
     }
+
+   /* ===== Desktop & Tablet (Default) ===== */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topbar-nav {
+    display: flex;
+    gap: 24px;
+}
+
+.mobile-menu-btn {
+    display: none;
+    font-size: 28px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* ===== Tablet ===== */
+
+@media (max-width: 900px) {
+
+    .article-outer {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .sidebar-sticky {
+        position: static;
+    }
+
+    .more-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .article-headline {
+        font-size: 32px;
+    }
+
+    /* Navigation stays visible on tablets */
+}
+
+/* ===== Mobile ===== */
+
+@media (max-width: 480px) {
+
+    .article-headline {
+        font-size: 28px;
+    }
+
+    /* Hide desktop navigation */
+    .topbar-nav {
+        display: none;
+    }
+
+    /* Show hamburger only on phones */
+    .mobile-menu-btn {
+        display: block;
+    }
+}
