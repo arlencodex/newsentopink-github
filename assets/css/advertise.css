@@ -344,12 +344,9 @@
     footer .ft-links a:hover { color: #fff; }
 
     /* ── RESPONSIVE ── */
-    @media (max-width: 900px) {
-      .article-outer { grid-template-columns: 1fr; gap: 40px; }
-      .sidebar-sticky { position: static; }
-      .more-grid { grid-template-columns: 1fr; }
-      .article-headline { font-size: 32px; }
-      .topbar{
+/* HEADER */
+
+.topbar{
     background:#111;
     padding:0 40px;
     display:flex;
@@ -384,18 +381,25 @@
     color:#fff;
 }
 
-@media(max-width:900px){
 
-.topbar{
-    padding:0 20px;
-}
+/* MOBILE */
 
-.topbar-nav{
-    display:none;
-}
+@media (max-width:900px){
 
-}
+    .topbar{
+        padding:0 20px;
     }
+
+    .topbar-nav{
+        display:none;
+    }
+
+    .page-wrap{
+        padding:40px 24px;
+    }
+
+}
+
     footer{
     background:#000;
     color:#666;
