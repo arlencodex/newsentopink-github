@@ -349,7 +349,52 @@
       .sidebar-sticky { position: static; }
       .more-grid { grid-template-columns: 1fr; }
       .article-headline { font-size: 32px; }
-      .topbar-nav { display: none; }
+      .topbar{
+    background:#111;
+    padding:0 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.topbar-logo{
+    font-family:'Playfair Display',serif;
+    font-size:26px;
+    font-weight:900;
+    color:#fff;
+    padding:18px 0;
+}
+
+.topbar-logo span{
+    color:var(--accent);
+}
+
+.topbar-nav{
+    display:flex;
+    gap:24px;
+}
+
+.topbar-nav a{
+    color:#ccc;
+    font-size:13px;
+    font-family:'Inter',sans-serif;
+}
+
+.topbar-nav a:hover{
+    color:#fff;
+}
+
+@media(max-width:900px){
+
+.topbar{
+    padding:0 20px;
+}
+
+.topbar-nav{
+    display:none;
+}
+
+}
     }
     footer{
     background:#000;
