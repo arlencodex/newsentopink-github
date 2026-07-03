@@ -321,7 +321,7 @@
       line-height: 1.85;
     }
 
-  /* ── FOOTER ── */
+ /* ── FOOTER ── */
     footer {
       background: var(--ink);
       color: #666;
@@ -336,7 +336,7 @@
       font-family: 'Playfair Display', serif;
       font-size: 18px;
       font-weight: 900;
-      color: #ffcdcd;
+      color: #fff;
     }
     footer .ft-logo span { color: var(--accent); }
     footer .ft-links { display: flex; gap: 20px; }
@@ -350,61 +350,28 @@
       .more-grid { grid-template-columns: 1fr; }
       .article-headline { font-size: 32px; }
       .topbar-nav { display: none; }
-    
     }
-    /* ══════════════════════════════
-       RESPONSIVE
-    ══════════════════════════════ */
-    @media (max-width: 760px) {
-      .topnav { padding: 0 20px; }
-      .topnav-links { display: none; }
-      .page-band { padding: 24px 20px; }
-      .page-title { font-size: 30px; }
-      .intro-card, .touch-card, .why-card, .opps-card { padding: 28px 22px; }
-      footer { flex-direction: column; text-align: center; }
-      .ft-links { justify-content: center; flex-wrap: wrap; }
-    }
-     /* ── TOP BAR ── */
-    .topbar {
-      background: var(--ink);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 48px;
-    }
-    .topbar-logo {
-      font-family: 'Playfair Display', serif;
-      font-size: 22px;
-      font-weight: 900;
-      color: #fff;
-      letter-spacing: 0.02em;
-      padding: 14px 0;
-    }
-    .topbar-logo span { color: var(--accent); }
-    .topbar-nav { display: flex; gap: 0; }
-    .topbar-nav a {
-      font-family: 'Inter', sans-serif;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: #bbb;
-      padding: 18px 14px;
-      transition: color .2s;
-    }
-    .topbar-nav a:hover, .topbar-nav a.active { color: #fff; }
-    .topbar-nav a.active { border-bottom: 2px solid var(--accent); }
-    .breadcrumb{
-    max-width:1100px;
-    margin:0 auto 40px auto;
-    padding:0 40px;
+    footer{
+    background:#000;
+    color:#666;
+    padding:32px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
 }
 
-.breadcrumb span{
-    display:inline-block;
-    color:#c0392b;
-    font-size:13px;
-    font-weight:700;
-    letter-spacing:0.08em;
-    text-transform:uppercase;
+@media(max-width:768px){
+
+footer{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:16px;
+}
+
+.ft-links{
+    display:flex;
+    flex-wrap:wrap;
+    gap:14px;
+}
+
 }
