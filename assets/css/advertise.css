@@ -424,3 +424,12 @@ footer{
 }
 
 }
+.breadcrumb-title{
+    color:#c0392b;
+    font-family:'Inter',sans-serif;
+    font-size:15px;
+    font-weight:700;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin-bottom:40px;
+}
