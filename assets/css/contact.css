@@ -406,7 +406,7 @@
       background: var(--accent-dk);
     }
 
-    /* ── FOOTER ── */
+ /* ── FOOTER ── */
     footer {
       background: var(--ink);
       color: #666;
@@ -421,7 +421,7 @@
       font-family: 'Playfair Display', serif;
       font-size: 18px;
       font-weight: 900;
-      color: #ffcdcd;
+      color: #fff;
     }
     footer .ft-logo span { color: var(--accent); }
     footer .ft-links { display: flex; gap: 20px; }
@@ -435,61 +435,28 @@
       .more-grid { grid-template-columns: 1fr; }
       .article-headline { font-size: 32px; }
       .topbar-nav { display: none; }
-    
     }
+    footer{
+    background:#000;
+    color:#666;
+    padding:32px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
 
-    /* ── RESPONSIVE ── */
-    @media (max-width: 900px) {
-      .article-outer {
-        grid-template-columns: 1fr;
-        gap: 40px;
-        padding: 28px 18px;
-      }
+@media(max-width:768px){
 
-      .sidebar-sticky {
-        position: static;
-      }
+footer{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:16px;
+}
 
-      .about-header h1 {
-        font-size: 34px;
-      }
+.ft-links{
+    display:flex;
+    flex-wrap:wrap;
+    gap:14px;
+}
 
-      .about-header p {
-        font-size: 18px;
-        padding-left: 16px;
-      }
-
-      .topbar {
-        padding: 0 18px;
-      }
-
-      .topbar-nav {
-        display: none;
-      }
-
-      footer {
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 24px 18px;
-      }
-
-      .career-list {
-        flex-direction: column;
-        gap: 2px;
-      }
-    }
-
-    @media (max-width: 480px) {
-      .about-header h1 {
-        font-size: 28px;
-      }
-
-      .contact-card {
-        padding: 20px 16px;
-      }
-    }
-
-    /* small extra */
-    .mt-2 {
-      margin-top: 8px;
-    }
+}
