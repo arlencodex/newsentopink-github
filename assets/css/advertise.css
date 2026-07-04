@@ -424,15 +424,24 @@ footer{
 }
 
 }
- .breadcrumb{
-    margin-bottom:32px;
-}
+ /* breadcrumb */
+    .breadcrumb {
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      color: var(#9a9a9a);
+      letter-spacing: 0.05em;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
 
-.breadcrumb a{
-    color:var(--accent);
-    font-family:'Inter',sans-serif;
-    font-size:14px;
-    font-weight:700;
-    letter-spacing:0.14em;
-    text-transform:uppercase;
-}
+    .breadcrumb a {
+      color: var(#c0392b);
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .breadcrumb .sep {
+      color: var(#d8d8d8);
+    }
