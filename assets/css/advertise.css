@@ -424,14 +424,8 @@ footer{
 }
 
 }
-
-.breadcrumb-title{
-    font-family:'Inter',san 
-    font-size:14px;
-  padding-top:10px;
-    font-weight:700;
-    letter-spacing:0.14em;
-    text-transform:uppercase;
-    color:var(--accent);
-    margin-bottom:32px;
-}
+ .breadcrumb a {
+      color: var(--accent);
+      font-weight: 600;
+      text-transform: uppercase;
+    }
