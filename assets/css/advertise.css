@@ -425,7 +425,7 @@ footer{
 
 }
  .breadcrumb a {
-      color: var(--accent);
+      color: var#c0392b;
       font-weight: 600;
       text-transform: uppercase;
     }
