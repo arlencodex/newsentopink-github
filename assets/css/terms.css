@@ -677,5 +677,23 @@
       .more-grid { grid-template-columns: 1fr; }
       .article-headline { font-size: 32px; }
       .topbar-nav { display: none; }
-    
+    }
+    @media (max-width:900px){
+
+  footer{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 30px 24px;
+  }
+
+  footer .ft-links{
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  footer .ft-logo{
+    font-size: 32px;
+  }
+
     }
