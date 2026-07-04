@@ -424,8 +424,15 @@ footer{
 }
 
 }
- .breadcrumb a {
-      color: var#c0392b;
-      font-weight: 600;
-      text-transform: uppercase;
-    }
+ .breadcrumb{
+    margin-bottom:32px;
+}
+
+.breadcrumb a{
+    color:var(--accent);
+    font-family:'Inter',sans-serif;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+}
