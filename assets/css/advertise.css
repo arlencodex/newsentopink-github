@@ -343,68 +343,99 @@
     footer .ft-links a { color: #555; transition: color .2s; }
     footer .ft-links a:hover { color: #fff; }
 
-    /* ── RESPONSIVE ── */
-    @media (max-width: 900px) {
-      .article-outer { grid-template-columns: 1fr; gap: 40px; }
-      .sidebar-sticky { position: static; }
-      .more-grid { grid-template-columns: 1fr; }
-      .article-headline { font-size: 32px; }
-      .topbar-nav { display: none; }
-    
-    }
-    /* ══════════════════════════════
-       RESPONSIVE
-    ══════════════════════════════ */
-    @media (max-width: 760px) {
-      .topnav { padding: 0 20px; }
-      .topnav-links { display: none; }
-      .page-band { padding: 24px 20px; }
-      .page-title { font-size: 30px; }
-      .intro-card, .touch-card, .why-card, .opps-card { padding: 28px 22px; }
-      footer { flex-direction: column; text-align: center; }
-      .ft-links { justify-content: center; flex-wrap: wrap; }
-    }
-     /* ── TOP BAR ── */
-    .topbar {
-      background: var(--ink);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 48px;
-    }
-    .topbar-logo {
-      font-family: 'Playfair Display', serif;
-      font-size: 22px;
-      font-weight: 900;
-      color: #fff;
-      letter-spacing: 0.02em;
-      padding: 14px 0;
-    }
-    .topbar-logo span { color: var(--accent); }
-    .topbar-nav { display: flex; gap: 0; }
-    .topbar-nav a {
-      font-family: 'Inter', sans-serif;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: #bbb;
-      padding: 18px 14px;
-      transition: color .2s;
-    }
-    .topbar-nav a:hover, .topbar-nav a.active { color: #fff; }
-    .topbar-nav a.active { border-bottom: 2px solid var(--accent); }
-    .breadcrumb{
-    max-width:1100px;
-    margin:0 auto 40px auto;
-    padding:0 40px;
+   /* ============================================================
+   MOBILE RESPONSIVE FIXES — Advertise Page
+   Add this AFTER your existing CSS (advertise.css).
+   Note: your file already has @media rules for ".topnav" /
+   ".article-outer" etc. which aren't used on this page —
+   those are safe to leave, they just won't apply. The rules
+   below target the classes this page actually uses:
+   .topbar / .topbar-nav / .page-wrap / .intro-card / .touch-card /
+   .why-card / .opps-card / .check-item / footer
+   ============================================================ */
+
+@media (max-width: 900px) {
+  .page-wrap { padding: 44px 28px; }
+  .page-band { padding: 30px 28px 24px; }
 }
 
-.breadcrumb span{
-    display:inline-block;
-    color:#c0392b;
-    font-size:13px;
-    font-weight:700;
-    letter-spacing:0.08em;
-    text-transform:uppercase;
+/* ── MOBILE (≤768px) ── */
+@media (max-width: 768px) {
+
+  html, body { overflow-x: hidden; }
+
+  /* Top bar */
+  .topbar { padding: 0 20px; flex-wrap: wrap; }
+  .topbar-logo { font-size: 19px; padding: 12px 0; }
+  .topbar-nav {
+    width: 100%;
+    justify-content: flex-start;
+    overflow-x: auto;
+    gap: 0;
+    padding-bottom: 4px;
+  }
+  .topbar-nav::-webkit-scrollbar { display: none; }
+  .topbar-nav a { font-size: 11px; padding: 10px 10px; white-space: nowrap; }
+
+  /* Breadcrumb */
+  .breadcrumb { padding: 0 20px; margin: 0 auto 28px auto; }
+
+  /* Page wrap / spacing */
+  .page-wrap { padding: 32px 20px; }
+  .page-title { font-size: 26px; }
+
+  /* Intro card */
+  .intro-card { margin-bottom: 40px; }
+  .intro-card p { font-size: 15.5px; line-height: 1.75; }
+  .intro-card p:first-child { font-size: 16.5px; }
+
+  /* Get in touch card */
+  .touch-card { padding: 30px 22px; margin-bottom: 16px; }
+  .touch-card h2 { font-size: 24px; margin-bottom: 14px; }
+  .touch-card p { font-size: 15px; }
+  .touch-email { font-size: 15px; word-break: break-word; }
+  .touch-closing { font-size: 14px; }
+
+  /* Why advertise card */
+  .why-card { padding: 26px 20px; margin-bottom: 16px; }
+  .why-card h2 { font-size: 22px; }
+  .check-item {
+    font-size: 14.5px;
+    padding: 13px 16px;
+    gap: 12px;
+    line-height: 1.45;
+  }
+  .check-icon { width: 20px; height: 20px; font-size: 11px; }
+
+  /* Advertising opportunities card */
+  .opps-card { padding: 26px 20px; margin-bottom: 16px; }
+  .opps-card h2 { font-size: 22px; }
+  .opps-card p { font-size: 15px; }
+
+  /* Footer */
+  footer {
+    flex-direction: column;
+    gap: 14px;
+    text-align: center;
+    padding: 24px 20px;
+  }
+  .ft-links { flex-wrap: wrap; justify-content: center; gap: 14px 18px; }
+}
+
+/* ── SMALL MOBILE (≤480px) ── */
+@media (max-width: 480px) {
+  .topbar-logo { font-size: 17px; }
+  .page-title { font-size: 22px; }
+
+  .intro-card p { font-size: 14.5px; }
+  .intro-card p:first-child { font-size: 15.5px; }
+
+  .touch-card h2 { font-size: 21px; }
+  .touch-card p { font-size: 14px; }
+  .touch-email { font-size: 14px; }
+
+  .why-card h2, .opps-card h2 { font-size: 20px; }
+  .check-item { font-size: 13.5px; padding: 12px 14px; }
+
+  .ft-logo { font-size: 16px; }
 }
