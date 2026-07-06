@@ -317,9 +317,13 @@ nav a:hover, nav a.active {
   display: grid;
   grid-template-columns: 1fr 300px;
   gap: 36px;
+  align-items: start;
 }
 .main-col {}
-.sidebar-col {}
+.sidebar-col {
+  position: sticky;
+  top: 60px; /* clears the sticky nav */
+}
 
 /* ── CARD GRID ── */
 .card-grid {
@@ -719,15 +723,49 @@ footer {
 .card:nth-child(3) { animation-delay: 0.19s; }
 
 /* ============================================================
-   MOBILE RESPONSIVE FIXES — add this AFTER your existing CSS
-   Replaces/extends the old @media (max-width:560px) footer-only block
+   LAPTOP RANGE (901px–1279px)
+   Most real laptops (13"–15" screens at common browser zoom)
+   fall in this band, below your 1280px design width but above
+   the 900px tablet breakpoint. Without this, the layout was
+   just the desktop grid getting squeezed — cards and the hero
+   sidebar felt cramped and text started wrapping awkwardly.
    ============================================================ */
+@media (max-width: 1279px) and (min-width: 901px) {
 
-/* ── TABLET (existing 900px breakpoint — kept as is, just adding a couple of missing pieces) ── */
+  .container { padding: 28px 20px; }
+
+  /* Slightly narrow the fixed hero/sidebar column so hero image keeps room to breathe */
+  .hero { grid-template-columns: 1fr 300px; }
+  .hero-main img { height: 400px; }
+  .hero-title { font-size: 28px; }
+  .hero-sidebar-item img { width: 68px; height: 52px; }
+
+  /* Give sidebar a touch less width, main col a touch more, tighten gap */
+  .content-wrap { grid-template-columns: 1fr 270px; gap: 28px; }
+
+  /* Card grid stays 3-up but with tighter gutters so nothing feels squeezed */
+  .card-grid { gap: 18px; }
+  .card img { height: 160px; }
+  .card-title { font-size: 16px; }
+
+  /* Opinion strip: 4 columns is tight at this width — drop to 2x2 for readable line-length */
+  .opinion-grid { grid-template-columns: repeat(2, 1fr); }
+  .opinion-item:nth-child(2) { border-right: none; }
+  .opinion-item:nth-child(1),
+  .opinion-item:nth-child(2) { border-bottom: 1px solid var(--border); }
+
+  /* Photo strip: keep 4-up but shrink height slightly for the narrower column */
+  .photo-item img { height: 170px; }
+
+  .footer-top { grid-template-columns: 2fr 1fr 1fr 1fr; gap: 28px; }
+}
+
+/* ── TABLET (existing 900px breakpoint) ── */
 @media (max-width: 900px) {
   .logo { font-size: 38px; }
   .hero-main img { height: 320px; }
   .hero-title { font-size: 26px; }
+  .sidebar-col { position: static; }
 }
 
 /* ── MOBILE (≤768px) ── */
@@ -779,6 +817,7 @@ footer {
 
   /* Content layout — sidebar drops below main col */
   .content-wrap { grid-template-columns: 1fr; gap: 28px; }
+  .sidebar-col { position: static; }
 
   /* List articles — stack image above text on small screens */
   .list-article { flex-direction: column; padding: 14px; }
