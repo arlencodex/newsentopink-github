@@ -361,29 +361,56 @@ a { text-decoration: none; color: inherit; }
   line-height: 1.85;
 }
 
-/* ── FOOTER ── */
-footer {
-  background: var(--ink);
-  color: #666;
-  padding: 28px 48px;
-  font-family: 'Inter', sans-serif;
-  font-size: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-footer .ft-logo {
-  font-family: 'Playfair Display', serif;
-  font-size: 18px;
-  font-weight: 900;
-  color: #ffcdcd;
-}
-footer .ft-logo span { color: var(--accent); }
-footer .ft-links { display: flex; gap: 20px; flex-wrap: wrap; }
-footer .ft-links a { color: #555; transition: color .2s; }
-footer .ft-links a:hover { color: #fff; }
+    /* ── FOOTER ── */
+    footer {
+      background: var(--ink);
+      color: #666;
+      padding: 28px 48px;
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    footer .ft-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 18px;
+      font-weight: 900;
+      color: #ffcdcd;
+    }
+    footer .ft-logo span { color: var(--accent); }
+    footer .ft-links { display: flex; gap: 20px; }
+    footer .ft-links a { color: #555; transition: color .2s; }
+    footer .ft-links a:hover { color: #fff; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .article-outer { grid-template-columns: 1fr; gap: 40px; }
+      .sidebar-sticky { position: static; }
+      .more-grid { grid-template-columns: 1fr; }
+      .article-headline { font-size: 32px; }
+      .topbar-nav { display: none; }
+    }
+    @media (max-width:900px){
+
+  footer{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 30px 24px;
+  }
+
+  footer .ft-links{
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  footer .ft-logo{
+    font-size: 32px;
+  }
+
+    }
+
 
 /* ============================================================
    MOBILE RESPONSIVE — applies to every page using this stylesheet
