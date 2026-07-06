@@ -718,63 +718,111 @@ footer {
 .card:nth-child(2) { animation-delay: 0.12s; }
 .card:nth-child(3) { animation-delay: 0.19s; }
 
-/* ── RESPONSIVE ── */
+/* ============================================================
+   MOBILE RESPONSIVE FIXES — add this AFTER your existing CSS
+   Replaces/extends the old @media (max-width:560px) footer-only block
+   ============================================================ */
+
+/* ── TABLET (existing 900px breakpoint — kept as is, just adding a couple of missing pieces) ── */
 @media (max-width: 900px) {
-  .hero { grid-template-columns: 1fr; }
+  .logo { font-size: 38px; }
+  .hero-main img { height: 320px; }
+  .hero-title { font-size: 26px; }
+}
+
+/* ── MOBILE (≤768px) ── */
+@media (max-width: 768px) {
+
+  html, body { overflow-x: hidden; }
+
+  .container { padding: 20px 16px; }
+
+  /* Topbar */
+  .topbar-inner { padding: 0 16px; }
+  .topbar-date { font-size: 11px; }
+
+  /* Header */
+  header { padding: 14px 16px 12px; }
+  .header-inner { flex-wrap: wrap; gap: 8px; }
+  .logo { font-size: 30px; }
+  .tagline { font-size: 10px; letter-spacing: 0.1em; }
+
+  /* Nav */
+  .nav-inner { padding: 0 16px; }
+  nav a { font-size: 13px; padding: 11px 12px; }
+
+  /* Ticker */
+  .ticker-inner { padding: 0 16px; gap: 10px; }
+  .ticker-label { font-size: 11px; padding: 2px 8px; }
+  .ticker-text span { font-size: 13px; }
+
+  /* Hero */
+  .hero { grid-template-columns: 1fr; margin-bottom: 24px; }
+  .hero-main img { height: 220px; }
+  .hero-main-content { padding: 18px 16px; }
+  .hero-title { font-size: 22px; }
+  .hero-excerpt { font-size: 14px; }
   .hero-sidebar { border-left: none; border-top: 1px solid var(--border); }
-  .card-grid { grid-template-columns: repeat(2, 1fr); }
-  .content-wrap { grid-template-columns: 1fr; }
+  .hero-sidebar-item { padding: 14px 16px; }
+  .hero-sidebar-item img { width: 64px; height: 48px; }
+  .hero-sidebar-item-text h4 { font-size: 13px; }
+
+  /* Section headings */
+  .section-heading { margin-bottom: 16px; }
+  .section-heading h2 { font-size: 17px; }
+  .section-heading .view-all { font-size: 11px; padding: 4px 10px; }
+
+  /* Card grid — single column on mobile */
+  .card-grid { grid-template-columns: 1fr; gap: 16px; margin-bottom: 28px; }
+  .card img { height: 200px; }
+  .card-title { font-size: 16px; }
+
+  /* Content layout — sidebar drops below main col */
+  .content-wrap { grid-template-columns: 1fr; gap: 28px; }
+
+  /* List articles — stack image above text on small screens */
+  .list-article { flex-direction: column; padding: 14px; }
+  .list-article img { width: 100%; height: 180px; }
+  .list-article h3 { font-size: 16px; }
+
+  /* Opinion strip — 2 columns */
   .opinion-grid { grid-template-columns: repeat(2, 1fr); }
-  .footer-top { grid-template-columns: 1fr 1fr; }
+  .opinion-item { border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+  .opinion-item:nth-child(2n) { border-right: none; }
+
+  /* Photo strip — 2 columns */
   .photo-strip { grid-template-columns: repeat(2, 1fr); }
-}
-/* MOBILE FOOTER */
-@media (max-width:560px){
+  .photo-item img { height: 150px; }
 
-html,
-body{
-    overflow-x:hidden;
-}
+  /* Sidebar widgets */
+  .newsletter-widget { padding: 20px; }
+  .widget-item h4 { font-size: 13px; }
 
-footer{
-    padding:40px 20px 24px;
-    overflow:hidden;
-}
-
-.footer-inner{
-    width:100%;
-    max-width:100%;
+  /* Footer */
+  footer { padding: 32px 16px 20px; overflow: hidden; }
+  .footer-inner { width: 100%; max-width: 100%; }
+  .footer-top { display: flex; flex-direction: column; gap: 26px; padding-bottom: 24px; }
+  .footer-col { width: 100%; }
+  .footer-about { max-width: 100%; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .footer-bottom-links { flex-wrap: wrap; gap: 12px; }
+  .footer-bottom-links a { font-size: 13px; }
 }
 
-.footer-top{
-    display:flex;
-    flex-direction:column;
-    gap:30px;
-}
+/* ── SMALL MOBILE (≤480px) ── */
+@media (max-width: 480px) {
+  .logo { font-size: 26px; }
+  .tagline { display: none; } /* saves vertical space on very small screens */
 
-.footer-col{
-    width:100%;
-}
+  .hero-title { font-size: 19px; }
+  .hero-main img { height: 180px; }
 
-.footer-about{
-    max-width:100%;
-}
+  .opinion-grid { grid-template-columns: 1fr; }
+  .opinion-item { border-right: none; }
 
-.footer-bottom{
-    display:flex;
-    flex-direction:column;
-    align-items:flex-start;
-    gap:16px;
-}
+  .photo-strip { grid-template-columns: 1fr; }
+  .photo-item img { height: 180px; }
 
-.footer-bottom-links{
-    display:flex;
-    flex-wrap:wrap;
-    gap:12px;
-}
-
-.footer-bottom-links a{
-    font-size:14px;
-}
-
+  .card-title { font-size: 15px; }
+  .list-article h3 { font-size: 15px; }
 }
