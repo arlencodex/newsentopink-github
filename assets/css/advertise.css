@@ -410,8 +410,14 @@ footer .ft-links a:hover { color: #fff; }
      Desktop/tablet (>768px) keep the full menu. */
   .topbar-nav { display: none; }
 
-  /* Breadcrumb */
-  .breadcrumb { padding: 14px 20px 0; margin: 0 auto 28px auto; }
+ .breadcrumb {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--accent);
+  padding: 32px 40px 0;
+}
 
   /* Page wrap / spacing */
   .page-wrap  { padding: 32px 20px; }
@@ -445,16 +451,13 @@ footer .ft-links a:hover { color: #fff; }
   .opps-card h2 { font-size: 22px; }
   .opps-card p { font-size: 15px; }
 
-  /* Footer */
-  footer {
-    flex-direction: column;
-    gap: 14px;
-    text-align: center;
-    padding: 24px 20px;
-  }
-  .ft-links { justify-content: center; gap: 14px 18px; }
+footer {
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 22px;
+  padding: 32px 24px;
 }
-
 /* ── SMALL MOBILE (≤480px) ── */
 @media (max-width: 480px) {
   .topbar-logo { font-size: 17px; }
