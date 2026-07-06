@@ -731,49 +731,46 @@ footer {
 /* MOBILE FOOTER */
 @media (max-width:560px){
 
+html,
+body{
+    overflow-x:hidden;
+}
+
 footer{
-    padding:40px 20px;
+    padding:40px 20px 24px;
+    overflow:hidden;
 }
 
-.footer-top{
-    display:block;
-}
-
-.footer-logo{
-    font-size:42px;
-    margin-bottom:15px;
-}
-
-.footer-about{
-    font-size:15px;
-    line-height:1.8;
+.footer-inner{
+    width:100%;
     max-width:100%;
 }
 
+.footer-top{
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+}
+
 .footer-col{
-    margin-top:35px;
+    width:100%;
 }
 
-.footer-col h4{
-    margin-bottom:15px;
-}
-
-.footer-col ul li{
-    margin-bottom:14px;
+.footer-about{
+    max-width:100%;
 }
 
 .footer-bottom{
-    display:block;
-}
-
-.footer-bottom p{
-    margin-bottom:20px;
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:16px;
 }
 
 .footer-bottom-links{
     display:flex;
     flex-wrap:wrap;
-    gap:10px 18px;
+    gap:12px;
 }
 
 .footer-bottom-links a{
