@@ -410,14 +410,19 @@ footer .ft-links a:hover { color: #fff; }
      Desktop/tablet (>768px) keep the full menu. */
   .topbar-nav { display: none; }
 
- .breadcrumb {
-  font-size: 20px;
-  font-weight: 700;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-  color: var(--accent);
-  padding: 32px 40px 0;
-}
+ /* Breadcrumb */
+    .breadcrumb {
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      color: var(--ink-muted);
+      letter-spacing: 0.05em;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .breadcrumb a { color: var(--accent); font-weight: 600; text-transform: uppercase; }
+    .breadcrumb .sep { color: var(--rule); }
 
   /* Page wrap / spacing */
   .page-wrap  { padding: 32px 20px; }
@@ -473,5 +478,21 @@ footer {
   .why-card h2, .opps-card h2 { font-size: 20px; }
   .check-item { font-size: 13.5px; padding: 12px 14px; }
 
-  .ft-logo { font-size: 16px; }
 }
+ footer{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 30px 24px;
+  }
+
+  footer .ft-links{
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  footer .ft-logo{
+    font-size: 32px;
+  }
+
+    }
