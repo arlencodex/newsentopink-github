@@ -321,26 +321,26 @@
       line-height: 1.85;
     }
 /* ── FOOTER ── */
-    footer {
-      background: var(--ink);
-      color: #666;
-      padding: 28px 48px;
-      font-family: 'Inter', sans-serif;
-      font-size: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    footer .ft-logo {
-      font-family: 'Playfair Display', serif;
-      font-size: 18px;
-      font-weight: 900;
-      color: #fff;
-    }
-    footer .ft-logo span { color: var(--accent); }
-    footer .ft-links { display: flex; gap: 20px; }
-    footer .ft-links a { color: #555; transition: color .2s; }
-    footer .ft-links a:hover { color: #fff; }
+footer {
+  background: var(--ink);
+  color: #666;
+  padding: 28px 48px;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+footer .ft-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 900;
+  color: #fff;
+}
+footer .ft-logo span { color: var(--accent); }
+footer .ft-links { display: flex; gap: 20px; }
+footer .ft-links a { color: #555; transition: color .2s; }
+footer .ft-links a:hover { color: #fff; }
 
    /* ══════════════════════════════
    RESPONSIVE — REFINED
@@ -459,22 +459,30 @@
     .topbar rules defined above)
 ══════════════════════════════ */
 @media (max-width: 900px) {
-  .topbar { padding: 0 24px; }
-  .topbar-logo { font-size: 20px; padding: 12px 0; }
+  .topbar { padding: 0 48px; }
+  .topbar-logo { font-size: 24px; padding: 14px 0; }
   .topbar-nav { display: none; }
 }
 
 @media (max-width: 760px) {
-  .topbar { padding: 12px 20px; }
+  .topbar {
+    flex-direction: row;
+    align-items: center;
+    gap: 0;
+    padding: 0 48px;
+  }
+  .topbar-logo { font-size: 24px; padding: 14px 0; }
   footer {
     flex-direction: column;
     align-items: flex-start;
     gap: 16px;
-    padding: 28px 20px;
+    padding: 28px 48px;
   }
   footer .ft-links { flex-wrap: wrap; gap: 14px; }
 }
 
 @media (max-width: 420px) {
-  .topbar-logo { font-size: 18px; }
+  .topbar { padding: 0 24px; }
+  .topbar-logo { font-size: 22px; }
+  footer { padding: 28px 24px; }
 }
