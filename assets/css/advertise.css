@@ -321,59 +321,26 @@
       line-height: 1.85;
     }
 /* ── FOOTER ── */
- footer {
-  background: var(--dark);
-  color: #777;
-  padding: 40px 24px 20px;
-}
-.footer-inner {
-  max-width: 1280px;
-  margin: auto;
-}
-.footer-top {
-  display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1fr;
-  gap: 40px;
-  padding-bottom: 32px;
-  border-bottom: 1px solid #222;
-  margin-bottom: 24px;
-}
-.footer-logo {
-  font-family: 'Playfair Display', serif;
-  font-size: 28px;
-  font-weight: 900;
-  color: var(--white);
-  margin-bottom: 10px;
-}
-.footer-logo span { color: var(--red); }
-.footer-about { font-size: 13px; line-height: 1.7; margin-bottom: 16px; }
-.footer-col h4 {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--white);
-  margin-bottom: 14px;
-}
-.footer-col ul { list-style: none; }
-.footer-col ul li { margin-bottom: 8px; }
-.footer-col ul li a {
-  font-size: 13px;
-  color: #777;
-  transition: color 0.2s;
-}
-.footer-col ul li a:hover { color: var(--white); }
-.footer-bottom {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+footer {
+  background: var(--ink);
+  color: #666;
+  padding: 28px 48px;
+  font-family: 'Inter', sans-serif;
   font-size: 12px;
-  color: #555;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
-.footer-bottom-links { display: flex; gap: 16px; }
-.footer-bottom-links a { color: #555; }
-.footer-bottom-links a:hover { color: #aaa; }
+footer .ft-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 900;
+  color: #fff;
+}
+footer .ft-logo span { color: var(--accent); }
+footer .ft-links { display: flex; gap: 20px; }
+footer .ft-links a { color: #555; transition: color .2s; }
+footer .ft-links a:hover { color: #fff; }
 
    /* ══════════════════════════════
    RESPONSIVE — REFINED
@@ -390,11 +357,10 @@
 @media (max-width: 900px) {
   .topbar { padding: 0 24px; }
   .topbar-logo { font-size: 20px; padding: 12px 0; }
-  .topbar-nav a { padding: 16px 10px; font-size: 11px; }
+  .topbar-nav { display: none; }
 
   .page-wrap { padding: 40px 24px; }
   .breadcrumb { padding: 0 24px; margin-bottom: 32px; }
- .footer-top { grid-template-columns: 1fr 1fr; }
   .touch-card h2, .why-card h2, .opps-card h2 { font-size: 26px; }
   .intro-card p, .why-card p, .opps-card p { font-size: 16px; }
 }
@@ -406,11 +372,13 @@
     padding: 12px 20px;
     gap: 4px;
   }
-  .topbar-nav {
-    flex-wrap: wrap;
-    justify-content: center;
+  footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 28px 20px;
   }
-  .topbar-nav a { padding: 8px 10px; font-size: 11px; }
+  footer .ft-links { flex-wrap: wrap; gap: 14px; }
 
   .page-wrap { padding: 32px 20px; }
   .breadcrumb { padding: 0 20px; margin-bottom: 24px; }
@@ -483,4 +451,30 @@
     font-weight:700;
     letter-spacing:0.08em;
     text-transform:uppercase;
+}
+
+/* ══════════════════════════════
+   HEADER / FOOTER RESPONSIVE OVERRIDES
+   (placed last so they win over the base
+    .topbar rules defined above)
+══════════════════════════════ */
+@media (max-width: 900px) {
+  .topbar { padding: 0 24px; }
+  .topbar-logo { font-size: 20px; padding: 12px 0; }
+  .topbar-nav { display: none; }
+}
+
+@media (max-width: 760px) {
+  .topbar { padding: 12px 20px; }
+  footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 28px 20px;
+  }
+  footer .ft-links { flex-wrap: wrap; gap: 14px; }
+}
+
+@media (max-width: 420px) {
+  .topbar-logo { font-size: 18px; }
 }
