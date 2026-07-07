@@ -343,120 +343,106 @@
     footer .ft-links a { color: #555; transition: color .2s; }
     footer .ft-links a:hover { color: #fff; }
 
-   /* ══════════════════════════════
-   RESPONSIVE — REFINED
-══════════════════════════════ */
+   /* ============================================================
+   MOBILE RESPONSIVE FIXES — Advertise Page
+   Add this AFTER your existing CSS (advertise.css).
+   Note: your file already has @media rules for ".topnav" /
+   ".article-outer" etc. which aren't used on this page —
+   those are safe to leave, they just won't apply. The rules
+   below target the classes this page actually uses:
+   .topbar / .topbar-nav / .page-wrap / .intro-card / .touch-card /
+   .why-card / .opps-card / .check-item / footer
+   ============================================================ */
 
-/* ── Small laptop / tablet landscape (≤1024px) ── */
-@media (max-width: 1024px) {
-  .page-wrap { padding: 48px 32px; }
-  .why-card, .opps-card { padding: 32px 36px; }
-  .touch-card { padding: 36px 40px; }
-}
-
-/* ── Tablet (≤900px) ── */
 @media (max-width: 900px) {
-  .topbar { padding: 0 24px; }
-  .topbar-logo { font-size: 20px; padding: 12px 0; }
-  .topbar-nav a { padding: 16px 10px; font-size: 11px; }
-
-  .page-wrap { padding: 40px 24px; }
-  .breadcrumb { padding: 0 24px; margin-bottom: 32px; }
-
-  .touch-card h2, .why-card h2, .opps-card h2 { font-size: 26px; }
-  .intro-card p, .why-card p, .opps-card p { font-size: 16px; }
+  .page-wrap { padding: 44px 28px; }
+  .page-band { padding: 30px 28px 24px; }
 }
 
-/* ── Mobile (≤760px) ── */
-@media (max-width: 760px) {
-  .topbar {
-    flex-direction: column;
-    padding: 12px 20px;
-    gap: 4px;
-  }
+/* ── MOBILE (≤768px) ── */
+@media (max-width: 768px) {
+
+  html, body { overflow-x: hidden; }
+
+  /* Top bar */
+  .topbar { padding: 0 20px; flex-wrap: wrap; }
+  .topbar-logo { font-size: 19px; padding: 12px 0; }
   .topbar-nav {
-    flex-wrap: wrap;
-    justify-content: center;
+    width: 100%;
+    justify-content: flex-start;
+    overflow-x: auto;
+    gap: 0;
+    padding-bottom: 4px;
   }
-  .topbar-nav a { padding: 8px 10px; font-size: 11px; }
+  .topbar-nav::-webkit-scrollbar { display: none; }
+  .topbar-nav a { font-size: 11px; padding: 10px 10px; white-space: nowrap; }
 
+  /* Breadcrumb */
+  .breadcrumb { padding: 0 20px; margin: 0 auto 28px auto; }
+
+  /* Page wrap / spacing */
   .page-wrap { padding: 32px 20px; }
-  .breadcrumb { padding: 0 20px; margin-bottom: 24px; }
-  .breadcrumb span { font-size: 12px; }
+  .page-title { font-size: 26px; }
 
-  .intro-card, .touch-card, .why-card, .opps-card { padding: 26px 20px; }
-  .intro-card p { font-size: 15px; line-height: 1.7; margin-bottom: 16px; }
+  /* Intro card */
+  .intro-card { margin-bottom: 40px; }
+  .intro-card p { font-size: 15.5px; line-height: 1.75; }
+  .intro-card p:first-child { font-size: 16.5px; }
 
-  .touch-card h2 { font-size: 24px; }
+  /* Get in touch card */
+  .touch-card { padding: 30px 22px; margin-bottom: 16px; }
+  .touch-card h2 { font-size: 24px; margin-bottom: 14px; }
   .touch-card p { font-size: 15px; }
-  .touch-email { font-size: 15px; }
-  .touch-closing { font-size: 13px; }
+  .touch-email { font-size: 15px; word-break: break-word; }
+  .touch-closing { font-size: 14px; }
 
-  .why-card h2, .opps-card h2 { font-size: 22px; }
+  /* Why advertise card */
+  .why-card { padding: 26px 20px; margin-bottom: 16px; }
+  .why-card h2 { font-size: 22px; }
   .check-item {
-    font-size: 14px;
-    padding: 12px 16px;
+    font-size: 14.5px;
+    padding: 13px 16px;
     gap: 12px;
+    line-height: 1.45;
   }
+  .check-icon { width: 20px; height: 20px; font-size: 11px; }
+
+  /* Advertising opportunities card */
+  .opps-card { padding: 26px 20px; margin-bottom: 16px; }
+  .opps-card h2 { font-size: 22px; }
   .opps-card p { font-size: 15px; }
 
-  footer {
+  footer{
     flex-direction: column;
-    gap: 10px;
-    padding: 22px 20px;
-    text-align: center;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 30px 24px;
   }
-  .ft-links { justify-content: center; flex-wrap: wrap; gap: 14px; }
-}
 
-/* ── Small phones (≤420px) ── */
-@media (max-width: 420px) {
-  .topbar-logo { font-size: 18px; }
-  .touch-card h2, .why-card h2, .opps-card h2 { font-size: 20px; }
-  .check-item { font-size: 13px; padding: 10px 14px; }
-  .intro-card p, .touch-card p, .opps-card p { font-size: 14px; }
-}
-     /* ── TOP BAR ── */
-    .topbar {
-      background: var(--ink);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 48px;
-    }
-    .topbar-logo {
-      font-family: 'Playfair Display', serif;
-      font-size: 22px;
-      font-weight: 900;
-      color: #fff;
-      letter-spacing: 0.02em;
-      padding: 14px 0;
-    }
-    .topbar-logo span { color: var(--accent); }
-    .topbar-nav { display: flex; gap: 0; }
-    .topbar-nav a {
-      font-family: 'Inter', sans-serif;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: #bbb;
-      padding: 18px 14px;
-      transition: color .2s;
-    }
-    .topbar-nav a:hover, .topbar-nav a.active { color: #fff; }
-    .topbar-nav a.active { border-bottom: 2px solid var(--accent); }
-    .breadcrumb{
-    max-width:1100px;
-    margin:0 auto 40px auto;
-    padding:0 40px;
-}
+  footer .ft-links{
+    flex-wrap: wrap;
+    gap: 12px;
+  }
 
-.breadcrumb span{
-    display:inline-block;
-    color:#c0392b;
-    font-size:13px;
-    font-weight:700;
-    letter-spacing:0.08em;
-    text-transform:uppercase;
+  footer .ft-logo{
+    font-size: 32px;
+  }
+}
+/* ── SMALL MOBILE (≤480px) ── */
+@media (max-width: 480px) {
+  .topbar-logo { font-size: 17px; }
+  .page-title { font-size: 22px; }
+
+  .intro-card p { font-size: 14.5px; }
+  .intro-card p:first-child { font-size: 15.5px; }
+
+  .touch-card h2 { font-size: 21px; }
+  .touch-card p { font-size: 14px; }
+  .touch-email { font-size: 14px; }
+
+  .why-card h2, .opps-card h2 { font-size: 20px; }
+  .check-item { font-size: 13.5px; padding: 12px 14px; }
+
+  .ft-logo { font-size: 16px; }
+
 }
