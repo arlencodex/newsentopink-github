@@ -1,16 +1,14 @@
-// Scroll progress bar for the About page
-(function () {
-  var bar = document.getElementById('progress-bar');
-  if (!bar) return;
 
-  function update() {
-    var scrollTop = window.scrollY || document.documentElement.scrollTop;
-    var height = document.documentElement.scrollHeight - window.innerHeight;
-    var pct = height > 0 ? (scrollTop / height) * 100 : 0;
-    bar.style.width = pct + '%';
+  // Reading progress bar (top + sidebar)
+  function updateProgress() {
+    const article = document.getElementById('article-main');
+    const rect = article.getBoundingClientRect();
+    const articleHeight = article.offsetHeight;
+    const scrolled = -rect.top;
+    const pct = Math.min(100, Math.max(0, (scrolled / (articleHeight - window.innerHeight)) * 100));
+
+    document.getElementById('progress-bar').style.width = pct + '%';
+    document.getElementById('sidebar-fill').style.width = pct + '%';
+    document.getElementById('progress-label').textContent = Math.round(pct) + '% complete';
   }
-
-  window.addEventListener('scroll', update, { passive: true });
-  window.addEventListener('resize', update);
-  update();
-})();
+  window.addEventListener('scroll', updateProgress, { passive: true });
