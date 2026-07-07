@@ -320,88 +320,8 @@
       color: var(--ink-soft);
       line-height: 1.85;
     }
-
-  /* ── FOOTER ── */
-    footer {
-      background: var(--ink);
-      color: #666;
-      padding: 28px 48px;
-      font-family: 'Inter', sans-serif;
-      font-size: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    footer .ft-logo {
-      font-family: 'Playfair Display', serif;
-      font-size: 18px;
-      font-weight: 900;
-      color: #ffcdcd;
-    }
-    footer .ft-logo span { color: var(--accent); }
-    footer .ft-links { display: flex; gap: 20px; }
-    footer .ft-links a { color: #555; transition: color .2s; }
-    footer .ft-links a:hover { color: #fff; }
-
-   /* ══════════════════════════════
-   RESPONSIVE — REFINED
-══════════════════════════════ */
-
-/* ── Small laptop / tablet landscape (≤1024px) ── */
-@media (max-width: 1024px) {
-  .page-wrap { padding: 48px 32px; }
-  .why-card, .opps-card { padding: 32px 36px; }
-  .touch-card { padding: 36px 40px; }
-}
-
-/* ── Tablet (≤900px) ── */
-@media (max-width: 900px) {
-  .topbar { padding: 0 24px; }
-  .topbar-logo { font-size: 20px; padding: 12px 0; }
-  .topbar-nav a { padding: 16px 10px; font-size: 11px; }
-
-  .page-wrap { padding: 40px 24px; }
-  .breadcrumb { padding: 0 24px; margin-bottom: 32px; }
-
-  .touch-card h2, .why-card h2, .opps-card h2 { font-size: 26px; }
-  .intro-card p, .why-card p, .opps-card p { font-size: 16px; }
-}
-
-/* ── Mobile (≤760px) ── */
-@media (max-width: 760px) {
-  .topbar {
-    flex-direction: column;
-    padding: 12px 20px;
-    gap: 4px;
-  }
-  .topbar-nav {
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-  .topbar-nav a { padding: 8px 10px; font-size: 11px; }
-
-  .page-wrap { padding: 32px 20px; }
-  .breadcrumb { padding: 0 20px; margin-bottom: 24px; }
-  .breadcrumb span { font-size: 12px; }
-
-  .intro-card, .touch-card, .why-card, .opps-card { padding: 26px 20px; }
-  .intro-card p { font-size: 15px; line-height: 1.7; margin-bottom: 16px; }
-
-  .touch-card h2 { font-size: 24px; }
-  .touch-card p { font-size: 15px; }
-  .touch-email { font-size: 15px; }
-  .touch-closing { font-size: 13px; }
-
-  .why-card h2, .opps-card h2 { font-size: 22px; }
-  .check-item {
-    font-size: 14px;
-    padding: 12px 16px;
-    gap: 12px;
-  }
-  .opps-card p { font-size: 15px; }
-
 /* ── FOOTER ── */
-footer {
+ footer {
   background: var(--dark);
   color: #777;
   padding: 40px 24px 20px;
@@ -455,6 +375,62 @@ footer {
 .footer-bottom-links a { color: #555; }
 .footer-bottom-links a:hover { color: #aaa; }
 
+   /* ══════════════════════════════
+   RESPONSIVE — REFINED
+══════════════════════════════ */
+
+/* ── Small laptop / tablet landscape (≤1024px) ── */
+@media (max-width: 1024px) {
+  .page-wrap { padding: 48px 32px; }
+  .why-card, .opps-card { padding: 32px 36px; }
+  .touch-card { padding: 36px 40px; }
+}
+
+/* ── Tablet (≤900px) ── */
+@media (max-width: 900px) {
+  .topbar { padding: 0 24px; }
+  .topbar-logo { font-size: 20px; padding: 12px 0; }
+  .topbar-nav a { padding: 16px 10px; font-size: 11px; }
+
+  .page-wrap { padding: 40px 24px; }
+  .breadcrumb { padding: 0 24px; margin-bottom: 32px; }
+ .footer-top { grid-template-columns: 1fr 1fr; }
+  .touch-card h2, .why-card h2, .opps-card h2 { font-size: 26px; }
+  .intro-card p, .why-card p, .opps-card p { font-size: 16px; }
+}
+
+/* ── Mobile (≤760px) ── */
+@media (max-width: 760px) {
+  .topbar {
+    flex-direction: column;
+    padding: 12px 20px;
+    gap: 4px;
+  }
+  .topbar-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .topbar-nav a { padding: 8px 10px; font-size: 11px; }
+
+  .page-wrap { padding: 32px 20px; }
+  .breadcrumb { padding: 0 20px; margin-bottom: 24px; }
+  .breadcrumb span { font-size: 12px; }
+
+  .intro-card, .touch-card, .why-card, .opps-card { padding: 26px 20px; }
+  .intro-card p { font-size: 15px; line-height: 1.7; margin-bottom: 16px; }
+
+  .touch-card h2 { font-size: 24px; }
+  .touch-card p { font-size: 15px; }
+  .touch-email { font-size: 15px; }
+  .touch-closing { font-size: 13px; }
+
+  .why-card h2, .opps-card h2 { font-size: 22px; }
+  .check-item {
+    font-size: 14px;
+    padding: 12px 16px;
+    gap: 12px;
+  }
+  .opps-card p { font-size: 15px; }
 }
 
 /* ── Small phones (≤420px) ── */
