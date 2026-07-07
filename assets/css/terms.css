@@ -683,17 +683,17 @@
   footer{
     flex-direction: column;
     align-items: flex-start;
-    gap: 15px;
-    padding: 30px 24px;
+    gap: 16px;
+    padding: 28px 48px;
   }
 
   footer .ft-links{
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 14px;
   }
 
   footer .ft-logo{
-    font-size: 32px;
+    font-size: 22px;
   }
 
     }
