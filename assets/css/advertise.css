@@ -321,26 +321,26 @@
       line-height: 1.85;
     }
 /* ── FOOTER ── */
-footer {
-  background: var(--ink);
-  color: #666;
-  padding: 28px 48px;
-  font-family: 'Inter', sans-serif;
-  font-size: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-footer .ft-logo {
-  font-family: 'Playfair Display', serif;
-  font-size: 18px;
-  font-weight: 900;
-  color: #fff;
-}
-footer .ft-logo span { color: var(--accent); }
-footer .ft-links { display: flex; gap: 20px; }
-footer .ft-links a { color: #555; transition: color .2s; }
-footer .ft-links a:hover { color: #fff; }
+    footer {
+      background: var(--ink);
+      color: #666;
+      padding: 28px 48px;
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    footer .ft-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 18px;
+      font-weight: 900;
+      color: #fff;
+    }
+    footer .ft-logo span { color: var(--accent); }
+    footer .ft-links { display: flex; gap: 20px; }
+    footer .ft-links a { color: #555; transition: color .2s; }
+    footer .ft-links a:hover { color: #fff; }
 
    /* ══════════════════════════════
    RESPONSIVE — REFINED
